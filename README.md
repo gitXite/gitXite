@@ -1,4 +1,4 @@
-<h1 align="left">Hi 👋, I'm Daniel</h1>
+<h1 align="left">Hi, I'm Daniel</h1>
 
 ## Currently I'm
 A software engineer student at Høgskulen på Vestlandet, Bergen. 
@@ -16,7 +16,7 @@ I build full-stack software and learn by shipping real projects.
 
 <img src="https://raw.githubusercontent.com/gitXite/gitXite/output/snake.svg" alt="Snake animation" />
 
-## 🚀 What I'm Working On
+## What I'm Working On
 ### SCAPE by md
 
 SCAPE by md is a full-stack hybrid e‑commerce service that prints, frames, and delivers beautiful and sentimental decoration pieces, tailored to you. 
@@ -31,19 +31,6 @@ Focusing on:
 - Creating, managing, and integrating microservices
 
 <a href='https://github.com/gitXite/terrain-service-refactored'>Terrain-Service</a>
-
-
-### HANDL
-I'm building HANDL, a full-stack web app that helps users create, manage, and share shopping lists in real time. Whether you're planning groceries solo or coordinating with family, HANDL keeps everything in sync across devices. 
-
-<a href='https://github.com/gitXite/handl_frontend'>Frontend</a> | <a href='https://github.com/gitXite/handl_backend'>Backend</a>
-
-Focusing on:
-- Authentication & session management (Passport.js)
-- RESTful API design
-- Responsive UI & clean UX in React
-- Real-time updates with Server-Sent Events (SSE)
-- Deployment & hosting (launch coming soon!)
 
 ## 🛠 Skills & Technologies
 #### Currently working with:
