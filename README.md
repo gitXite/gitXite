@@ -21,7 +21,7 @@ I build full-stack software and learn by shipping real projects.
 
 SCAPE by md is a full-stack hybrid e‑commerce service that prints, frames, and delivers beautiful and sentimental decoration pieces, tailored to you. 
 
-<a href='https://github.com/gitXite/scape-frontend'>Frontend</a> | <a href='https://github.com/gitXite/scape-backend'>Backend</a>
+<a href='https://github.com/gitXite/scape-frontend'>Frontend</a> | <a href='https://github.com/gitXite/scape-backend'>Backend</a> | <a href='https://github.com/gitXite/terrain-service-refactored'>Terrain-Service</a>
 
 Focusing on:
 - Building a real service
@@ -29,8 +29,6 @@ Focusing on:
 - 3D rendering with Three.js
 - STL file writing from DEM data
 - Creating, managing, and integrating microservices
-
-<a href='https://github.com/gitXite/terrain-service-refactored'>Terrain-Service</a>
 
 ## 🛠 Skills & Technologies
 #### Currently working with:
